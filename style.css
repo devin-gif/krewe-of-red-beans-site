@@ -1476,6 +1476,12 @@ img { display: block; max-width: 100%; }
   margin: 16px 0;
 }
 
+/* About section: the video runs full width under the text and photo */
+.mission-video { grid-column: 1 / -1; }
+.mission-video h3 { font-family: var(--font-serif); font-size: clamp(1.25rem, 2.4vw, 1.75rem); line-height: 1.5; max-width: 900px; margin-bottom: 20px; }
+.mission-video .program-video { margin: 0; }
+.mission-inner { row-gap: 48px; }
+
 .program-video iframe {
   position: absolute;
   inset: 0;
@@ -2341,8 +2347,8 @@ img { display: block; max-width: 100%; }
 }
 
 /* ===== NAV: collapse to the menu button before the links overflow =====
-   The longest link row needs ~1180px; this leaves room for a desktop scrollbar. */
-@media (max-width: 1219px) {
+   The longest link row needs ~1225px; this leaves room for a desktop scrollbar. */
+@media (max-width: 1249px) {
   .nav-links {
     display: none;
     flex-direction: column;
@@ -2463,4 +2469,66 @@ img { display: block; max-width: 100%; }
    Latin coverage. To go back to Legumo everywhere, delete this rule. */
 html[lang="es"] {
   --font-serif: 'Shantell Sans', 'Legumo', 'Playfair Display', Georgia, cursive;
+}
+
+/* ===== WHY BEANLANDIA PAGE ===== */
+.why-build { padding: 64px 0 72px; background: var(--cream); }
+
+.why-question { text-align: center; font-size: clamp(1.4rem, 3vw, 2rem); line-height: 1.5; }
+.why-question mark { background: #C1FF72; color: var(--charcoal); padding: 4px 12px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.why-question span { white-space: nowrap; }
+
+.why-diagram { display: block; width: 100%; max-width: 920px; height: auto; margin: 24px auto 40px; }
+.why-label { font-size: 25px; font-weight: 700; }
+.why-center { font-family: var(--font-serif); font-size: 30px; letter-spacing: 0.04em; }
+.why-num { font-family: var(--font-serif); font-size: 34px; }
+
+.why-photos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 40px; }
+.why-photo { aspect-ratio: 4 / 3; border-radius: var(--radius); overflow: hidden; background: var(--bean); }
+.why-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.why-photo--cut img { object-fit: contain; object-position: center bottom; padding: 14px 14px 0; }
+
+/* Seven cards: a row of three, then a row of four */
+.why-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; }
+.why-card { grid-column: span 3; background: var(--white); border: 1px solid rgba(0,0,0,0.07); border-radius: var(--radius); padding: 24px; }
+.why-card:nth-child(-n+3) { grid-column: span 4; }
+.why-card h3 { display: flex; align-items: center; gap: 12px; font-size: 1.1rem; line-height: 1.25; margin-bottom: 10px; }
+.why-card p { color: var(--gray); font-size: 0.95rem; line-height: 1.6; }
+.why-card a { color: var(--red); text-decoration: underline; }
+.why-chip { flex: none; display: grid; place-items: center; width: 46px; height: 32px; border-radius: 50% 46% 50% 48% / 56% 46% 54% 50%; background: var(--bean); font-family: var(--font-serif); font-size: 1.15rem; }
+
+.why-seed { padding: 72px 0; background: var(--white); }
+.why-seed-inner { display: grid; grid-template-columns: minmax(0, 340px) 1fr; gap: 56px; align-items: center; }
+.why-seed-inner img { display: block; width: 100%; height: auto; }
+.why-seed h2 { font-size: clamp(1.4rem, 2.8vw, 1.9rem); line-height: 1.4; margin-bottom: 24px; }
+.why-number { margin-bottom: 26px; font-size: 1.05rem; line-height: 1.5; }
+.why-number span { display: block; }
+.why-number strong { display: block; font-size: clamp(2.6rem, 8vw, 4.6rem); line-height: 1.15; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+
+.why-join { padding: 72px 0; background: #E3A0C8; color: var(--charcoal); }
+.why-join h2 { font-family: var(--font-serif); font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.2; margin-bottom: 20px; }
+.why-join p { max-width: 640px; font-size: 1.15rem; line-height: 1.6; margin-bottom: 14px; }
+.why-join .btn { margin: 14px 0 18px; }
+.why-join .why-join-note { font-weight: 600; margin: 0; }
+
+/* ===== REPORT CARD (Transparency page) ===== */
+.report-card { display: grid; grid-template-columns: minmax(0, 260px) 1fr; gap: 48px; align-items: center; }
+.report-card-cover img { display: block; width: 100%; height: auto; border: 1px solid rgba(0,0,0,0.12); border-radius: 6px; box-shadow: var(--shadow); }
+.report-card-stats { list-style: none; margin: 24px 0 28px; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px 28px; }
+.report-card-stats strong { display: block; font-family: var(--font-serif); font-size: 1.7rem; line-height: 1.2; color: var(--red); }
+.report-card-stats span { color: var(--gray); font-size: 0.95rem; line-height: 1.5; }
+
+@media (max-width: 900px) {
+  .why-photos { grid-template-columns: repeat(2, 1fr); }
+  .why-card, .why-card:nth-child(-n+3) { grid-column: span 6; }
+  .why-card:last-child { grid-column: 1 / -1; }
+}
+@media (max-width: 640px) {
+  .why-diagram { display: none; }   /* too small to read on phones; the numbered cards carry it */
+  .why-question { margin-bottom: 28px; }
+  .why-card, .why-card:nth-child(-n+3) { grid-column: 1 / -1; }
+  .why-seed-inner { grid-template-columns: 1fr; gap: 32px; }
+  .why-seed-inner img { max-width: 240px; margin: 0 auto; }
+  .report-card { grid-template-columns: 1fr; gap: 28px; }
+  .report-card-cover { max-width: 220px; }
 }

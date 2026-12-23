@@ -46,6 +46,8 @@ Then visit **http://localhost:8765**. Changes appear on refresh (no deploy neede
 | `style.css`          | Site-wide styles (brand colors defined in `:root` at top) |
 | `members.html` / `members.css` | Members page                                  |
 | `events.html`        | Events page                                             |
+| `why-beanlandia.html` | "Why Beanlandia Exists" page                          |
+| `docs/report-cards/` | Annual report cards linked from the Transparency page   |
 | `transparency.html`, `financial-reports.html` | Transparency pages           |
 | `donate-*.html`      | Individual donation / fund pages                        |
 | `images/`            | Photos and assets                                       |
@@ -68,7 +70,7 @@ Also update the matching count in the impact bar (`1,116+`).
 
 ## The Spanish version (`/es/`)
 
-Five pages have a hand-written Spanish counterpart in the `es/` folder:
+Six pages have a hand-written Spanish counterpart in the `es/` folder:
 
 | English | Spanish |
 | ------- | ------- |
@@ -77,6 +79,7 @@ Five pages have a hand-written Spanish counterpart in the `es/` folder:
 | `members.html` | `es/members.html` |
 | `donate-general.html` | `es/donate-general.html` |
 | `donate-beanlandia.html` | `es/donate-beanlandia.html` |
+| `why-beanlandia.html` | `es/why-beanlandia.html` |
 
 The other pages (`transparency.html`, `financial-reports.html`, and the
 individual `donate-*` cause pages) are English only. Links pointing to them
@@ -84,7 +87,7 @@ from a Spanish page are marked with `<span class="lang-note">(en inglés)</span>
 
 ### Rules to keep in mind when editing
 
-- **Edit both.** A change to any of the five English pages above needs the same
+- **Edit both.** A change to any of the six English pages above needs the same
   change in its Spanish counterpart, or the two drift apart.
 - **Spanish pages use root-absolute paths** (`/style.css`, `/images/…`,
   `/es/events.html`). Don't switch them to relative paths — Netlify serves

@@ -1200,6 +1200,32 @@ img { display: block; max-width: 100%; }
 
 .tier-card a { color: var(--red); text-decoration: underline; }
 
+@media (max-width: 640px) {
+  /* Name and price share a line; the description drops below so long emails fit */
+  .tier-card { flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; }
+  .tier-card h4,
+  .tier-price { min-width: 0; }
+  .tier-card p:not(.tier-price) { flex: 1 1 100%; }
+}
+
+/* ===== HISTORY MURAL PAGE ===== */
+.mural-photos-section { padding: 60px 24px 0; background: var(--white); }
+.mural-photos { max-width: 672px; margin: 0 auto; }
+.mural-photos img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 15 / 14;
+  object-fit: cover;
+  object-position: center 63%;   /* trim blank wall above and sidewalk below */
+  border-radius: var(--radius);
+}
+.mural-photos figcaption {
+  margin-top: 10px;
+  font-size: 0.85rem;
+  color: var(--gray);
+}
+
 /* ===== DONATE ===== */
 #donate {
   padding: 100px 0;
@@ -2194,30 +2220,8 @@ img { display: block; max-width: 100%; }
 /* Cut-out portraits stand on the bottom edge of the panel */
 .cause-tile-media--grounded img { object-position: center bottom; padding-bottom: 0; }
 
-/* Typographic panel for causes without a photo yet */
-.cause-tile-media--mural {
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  gap: 6px;
-  padding: 36px;
-  color: var(--cream);
-  background:
-    radial-gradient(circle at 85% 15%, rgba(212,160,23,0.38), transparent 55%),
-    var(--red);
-}
-.cause-tile-media-kicker {
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--gold);
-}
-.cause-tile-media-year {
-  font-family: var(--font-serif);
-  font-size: clamp(4rem, 9vw, 6.5rem);
-  line-height: 1;
-}
+/* Portrait mural photo: keep the soldier and horse in the wide panel */
+.cause-tile-media--mural img { object-position: center 40%; }
 
 .cause-tile-content {
   padding: 26px 28px 28px;
@@ -2278,7 +2282,6 @@ img { display: block; max-width: 100%; }
   .cause-tile--featured { flex-direction: column; }
   .cause-tile--featured .cause-tile-media { flex: none; min-height: 0; aspect-ratio: 16 / 10; }
   .cause-tile--featured .cause-tile-content { padding: 26px 28px 28px; }
-  .cause-tile-media--mural { padding: 28px; }
 }
 
 /* Back link on individual cause pages */

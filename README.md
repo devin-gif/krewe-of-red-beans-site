@@ -78,7 +78,7 @@ Five pages have a hand-written Spanish counterpart in the `es/` folder:
 | `donate-general.html` | `es/donate-general.html` |
 | `donate-beanlandia.html` | `es/donate-beanlandia.html` |
 
-The other pages (`transparency.html`, `financial-reports.html`, and the four
+The other pages (`transparency.html`, `financial-reports.html`, and the
 individual `donate-*` cause pages) are English only. Links pointing to them
 from a Spanish page are marked with `<span class="lang-note">(en inglés)</span>`.
 

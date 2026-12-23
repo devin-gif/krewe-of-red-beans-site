@@ -2347,8 +2347,8 @@ img { display: block; max-width: 100%; }
 }
 
 /* ===== NAV: collapse to the menu button before the links overflow =====
-   The longest link row needs ~1120px; this leaves room for a desktop scrollbar. */
-@media (max-width: 1149px) {
+   The longest link row needs ~1170px; this leaves room for a desktop scrollbar. */
+@media (max-width: 1199px) {
   .nav-links {
     display: none;
     flex-direction: column;

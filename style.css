@@ -2497,6 +2497,10 @@ html[lang="es"] {
 .why-card a { color: var(--red); text-decoration: underline; }
 .why-chip { flex: none; display: grid; place-items: center; width: 46px; height: 32px; border-radius: 50% 46% 50% 48% / 56% 46% 54% 50%; background: var(--bean); font-family: var(--font-serif); font-size: 1.15rem; }
 
+.why-banner { padding: 52px 0; background: #F2D50F; color: var(--charcoal); text-align: center; }
+.why-banner p { max-width: 860px; margin: 0 auto; font-size: clamp(1.35rem, 3vw, 2rem); font-weight: 600; line-height: 1.45; text-wrap: balance; }
+.why-banner em { font-family: var(--font-serif); font-style: normal; font-weight: 700; white-space: nowrap; }
+
 .why-seed { padding: 72px 0; background: var(--white); }
 .why-seed-inner { display: grid; grid-template-columns: minmax(0, 340px) 1fr; gap: 56px; align-items: center; }
 .why-seed-inner img { display: block; width: 100%; height: auto; }

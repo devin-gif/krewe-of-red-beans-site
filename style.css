@@ -2347,8 +2347,8 @@ img { display: block; max-width: 100%; }
 }
 
 /* ===== NAV: collapse to the menu button before the links overflow =====
-   The longest link row needs ~1225px; this leaves room for a desktop scrollbar. */
-@media (max-width: 1249px) {
+   The longest link row needs ~1120px; this leaves room for a desktop scrollbar. */
+@media (max-width: 1149px) {
   .nav-links {
     display: none;
     flex-direction: column;
@@ -2510,6 +2510,33 @@ html[lang="es"] {
 .why-join p { max-width: 640px; font-size: 1.15rem; line-height: 1.6; margin-bottom: 14px; }
 .why-join .btn { margin: 14px 0 18px; }
 .why-join .why-join-note { font-weight: 600; margin: 0; }
+
+/* ===== WOLF TRIBE PAGE ===== */
+.wolf-hero { background: var(--charcoal); color: var(--white); padding: 104px 0 64px; }
+.wolf-split { display: grid; grid-template-columns: 1.15fr 1fr; gap: 64px; align-items: center; }
+.wolf-split--flip { grid-template-columns: 1fr 1.15fr; }
+.wolf-split img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 30%; border-radius: var(--radius); }
+.wolf-hero h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.12; margin-bottom: 20px; }
+.wolf-hero .section-eyebrow { color: #FF9A3D; }
+.wolf-lede { font-size: 1.2rem; line-height: 1.7; color: rgba(255,255,255,0.88); max-width: 520px; margin-bottom: 28px; }
+.wolf-group { margin-top: 64px; margin-bottom: 0; }
+.wolf-group img { display: block; width: 100%; height: auto; border-radius: var(--radius); }
+.wolf-group figcaption { margin-top: 10px; font-size: 0.85rem; color: var(--gray); }
+.wolf-tradition { padding: 72px 0; }
+.wolf-tradition h2, .wolf-support h2 { font-family: var(--font-serif); font-size: clamp(1.6rem, 3vw, 2.3rem); line-height: 1.3; margin-bottom: 20px; }
+.wolf-tradition p:not(.section-eyebrow), .wolf-support p:not(.section-eyebrow) { color: var(--gray); font-size: 1.05rem; line-height: 1.75; margin-bottom: 16px; }
+.wolf-support { padding: 72px 0; background: var(--cream); scroll-margin-top: 64px; }
+.wolf-support .container { text-align: center; }
+.btn-wolf { background: #FF7A1A; border-color: #FF7A1A; color: var(--charcoal); font-weight: 700; }
+.btn-wolf:hover { background: #FF9A3D; border-color: #FF9A3D; color: var(--charcoal); }
+.btn-wolf--big { margin-top: 12px; padding: 20px 44px; font-size: 1.2rem; border-radius: 999px; box-shadow: 0 8px 24px rgba(255,122,26,0.35); }
+.wolf-support .wolf-form-note { margin: 18px 0 0; }
+
+@media (max-width: 760px) {
+  .wolf-split, .wolf-split--flip { grid-template-columns: 1fr; gap: 36px; }
+  .wolf-hero { padding-bottom: 48px; }
+  .wolf-group { margin-top: 48px; }
+}
 
 /* ===== REPORT CARD (Transparency page) ===== */
 .report-card { display: grid; grid-template-columns: minmax(0, 260px) 1fr; gap: 48px; align-items: center; }

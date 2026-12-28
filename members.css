@@ -523,107 +523,6 @@
   color: var(--charcoal);
 }
 
-/* ===== COMMUNITY BOARD ===== */
-#community {
-  padding: 100px 0;
-  background: var(--charcoal);
-  color: var(--white);
-}
-
-.community-inner {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 80px;
-  align-items: center;
-}
-
-.community-inner .section-eyebrow {
-  color: var(--gold);
-}
-
-.community-inner h2 {
-  font-family: var(--font-serif);
-  font-size: clamp(1.8rem, 3vw, 2.6rem);
-  color: var(--white);
-  margin-bottom: 16px;
-}
-
-.community-inner p {
-  color: rgba(255,255,255,0.75);
-  font-size: 1.05rem;
-  line-height: 1.7;
-  margin-bottom: 16px;
-}
-
-.notify-form {
-  margin-top: 28px;
-}
-
-.notify-form .form-input {
-  background: rgba(255,255,255,0.1);
-  border-color: rgba(255,255,255,0.2);
-  color: var(--white);
-}
-
-.notify-form .form-input::placeholder {
-  color: rgba(255,255,255,0.5);
-}
-
-.notify-form .form-input:focus {
-  outline-color: var(--gold);
-}
-
-.community-preview {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.board-preview {
-  width: 100%;
-  background: rgba(255,255,255,0.05);
-  border: 1px solid rgba(255,255,255,0.12);
-  border-radius: var(--radius);
-  overflow: hidden;
-}
-
-.board-channel {
-  padding: 18px 24px;
-  font-size: 0.95rem;
-  color: rgba(255,255,255,0.75);
-  border-bottom: 1px solid rgba(255,255,255,0.07);
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  transition: background 0.15s, color 0.15s;
-  cursor: default;
-}
-
-.board-channel:last-child {
-  border-bottom: none;
-}
-
-.board-category-header {
-  padding: 10px 24px 6px;
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--gold);
-  border-bottom: 1px solid rgba(255,255,255,0.07);
-  background: rgba(0,0,0,0.15);
-}
-
-.board-channel:hover {
-  background: rgba(255,255,255,0.08);
-  color: var(--white);
-}
-
-/* Coming Soon badge overlay on the board */
-.community-preview::after {
-  display: none; /* layout handled by the section heading instead */
-}
-
 /* ===== RESPONSIVE ===== */
 @media (max-width: 900px) {
   .invite-grid {
@@ -632,8 +531,7 @@
 
   .parade-inner,
   .recipe-inner,
-  .ideas-inner,
-  .community-inner {
+  .ideas-inner {
     grid-template-columns: 1fr;
     gap: 48px;
   }

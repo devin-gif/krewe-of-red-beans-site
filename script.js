@@ -1,3 +1,8 @@
+// Temporary notices: anything with data-until="YYYY-MM-DD" disappears at the start of that day (New Orleans time)
+document.querySelectorAll('[data-until]').forEach(el => {
+  if (Date.now() >= Date.parse(el.dataset.until + 'T00:00:00-06:00')) el.remove();
+});
+
 // Nav scroll effect
 const nav = document.getElementById('nav');
 window.addEventListener('scroll', () => {

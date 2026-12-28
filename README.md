@@ -69,6 +69,9 @@ To update the count, edit three spots in `index.html` (search for `member-tracke
 
 Also update the matching count in the impact bar (`1,116+`).
 
+**Temporary notices** (holiday closures and the like). Add `data-until="2027-01-04"` to any
+element and it disappears on its own at the start of that day, New Orleans time.
+
 ## The Spanish version (`/es/`)
 
 Seven pages have a hand-written Spanish counterpart in the `es/` folder:

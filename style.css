@@ -28,6 +28,10 @@
 
 html { scroll-behavior: smooth; }
 
+/* Homepage: menu links land with the heading just below the pinned nav + member tracker.
+   script.js measures the tracker and sets --pinned. */
+#member-tracker ~ section[id] { scroll-margin-top: calc(var(--pinned, 223px) - 76px); }
+
 body {
   font-family: var(--font-sans);
   color: var(--charcoal);
@@ -608,7 +612,7 @@ img { display: block; max-width: 100%; }
 }
 
 /* Beaning Sessions feature: wide and tall photos share one height */
-.beaning { margin-top: 56px; padding: 40px; background: var(--cream); border-radius: var(--radius); scroll-margin-top: 90px; }
+.beaning { margin-top: 56px; padding: 40px; background: var(--cream); border-radius: var(--radius); scroll-margin-top: calc(var(--pinned, 223px) + 20px); }
 .beaning h3 { font-family: var(--font-serif); font-size: clamp(1.6rem, 2.8vw, 2.2rem); line-height: 1.25; margin-bottom: 10px; }
 .beaning-lede { font-size: 1.15rem; line-height: 1.6; color: var(--gray); margin-bottom: 26px; }
 .beaning-photos { display: flex; gap: 14px; }
@@ -2372,8 +2376,8 @@ img { display: block; max-width: 100%; }
 }
 
 /* ===== NAV: collapse to the menu button before the links overflow =====
-   The longest link row needs ~1170px; this leaves room for a desktop scrollbar. */
-@media (max-width: 1199px) {
+   The longest link row needs ~1200px; this leaves room for a desktop scrollbar. */
+@media (max-width: 1229px) {
   .nav-links {
     display: none;
     flex-direction: column;

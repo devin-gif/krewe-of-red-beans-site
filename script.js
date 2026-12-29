@@ -3,6 +3,14 @@ document.querySelectorAll('[data-until]').forEach(el => {
   if (Date.now() >= Date.parse(el.dataset.until + 'T00:00:00-06:00')) el.remove();
 });
 
+// Homepage: tell the CSS how tall the pinned nav + member tracker are, so menu links don't land behind them
+const tracker = document.getElementById('member-tracker');
+if (tracker) {
+  const setPinned = () => document.documentElement.style.setProperty('--pinned', `${64 + tracker.offsetHeight}px`);
+  setPinned();
+  new ResizeObserver(setPinned).observe(tracker);
+}
+
 // Nav scroll effect
 const nav = document.getElementById('nav');
 window.addEventListener('scroll', () => {
